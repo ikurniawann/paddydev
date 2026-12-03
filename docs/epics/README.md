@@ -131,6 +131,7 @@ deploying-dev · ready-for-qa · blocked · done).
 | [EPIC-124](./EPIC-124-slip-izin-sakit-pribadi-tunjangan-penuh.md) | Slip Izin Sakit & Izin Pribadi Sesuai Hitungan HR, Tunjangan Penuh (`MODULE-PAYROLL`) | ready-for-qa | 2026-11-20 |
 | [EPIC-125](./EPIC-125-pengajuan-sampai-closing.md) | Pengajuan Karyawan Terbuka sampai Closing Periode (`MODULE-HRIS`) | ready-for-qa | 2026-11-21 |
 | [EPIC-126](./EPIC-126-list-lembur-tidak-terpotong.md) | Semua List Lembur Tampil Utuh, dengan Cari dan Halaman (`MODULE-HRIS`) | ready-for-qa | 2026-11-21 |
+| [EPIC-140](./EPIC-140-sakit-boleh-diajukan-mundur.md) | Izin Sakit Boleh Diajukan Sesudah Hari Sakit (`MODULE-HRIS`) | done | 2026-12-03 |
 
 Aturan:
 - Epic + registry ini adalah sumber kebenaran status pekerjaan (canonical).
